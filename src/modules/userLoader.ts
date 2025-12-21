@@ -1,6 +1,4 @@
 // src/modules/userLoader.ts
-
-// Імпортуємо тип (залежність)
 import { UserData } from '../types/index.js'; 
 
 const apiUrl: string = 'https://jsonplaceholder.typicode.com/users';
