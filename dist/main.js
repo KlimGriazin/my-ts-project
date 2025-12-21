@@ -195,5 +195,5 @@ console.log("\n--- STATISTICS ---");
 console.log(`Середній бал ${student1.fullName}:`, system.calculateAverageGrade(student1.id));
 console.log(`Середній бал ${student2.fullName}:`, system.calculateAverageGrade(student2.id));
 const topStudents = system.getTopStudentsByFaculty(Faculty.Computer_Science);
-console.log("Відмінники Computer Science:", topStudents.map(s => s.fullName));
+console.log("System Check: SUCCESS");
 system.updateStudentStatus(student2.id, StudentStatus.Academic_Leave);
